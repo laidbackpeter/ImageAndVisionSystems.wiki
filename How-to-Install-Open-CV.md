@@ -29,6 +29,35 @@ Virtual Environment should be used whenever you work on any Python based project
 There are many tools provide this virtualization e.g. pyenv, pipenv, virtualenv. Any tool will suffice but for this tutorial we will focus on pipenv.
 
 ## Mac
+Open your terminal and run the commands below:
+1. Ensure pip is the latest (For people who don't have the latest python)
+
+`python -m pip install pip --upgrade`
+
+2. Install pipenv
+
+`pip install pipenv`
+
+3. Verify pipenv is installed
+
+`pipenv`
+
+4. Create an env, make a directory where you want your env to be
+
+`cd {location where you want to create your env}
+mkdir image-and-vision-systems`
+
+5. Cd innto the directory and initialize an env
+
+`cd image-and-vision-systems
+pipenv install --python 3.9.1
+` 
+> This will create an virtual env with python 3.9.1 installed
+
+6. Activate the env
+
+`pipenv shell`
+
 
 ## Linux
 
