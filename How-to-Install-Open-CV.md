@@ -47,7 +47,7 @@ Open your terminal and run the commands below:
 `cd {location where you want to create your env}
 mkdir image-and-vision-systems`
 
-5. Cd innto the directory and initialize an env
+5. Cd into the directory and initialize an env
 
 `cd image-and-vision-systems
 pipenv install --python 3.9.1
@@ -65,9 +65,22 @@ pipenv install --python 3.9.1
 
 # How to install OpenCV
 
-## Confirming OpenCV is installed
+## Mac
+While inside the virtual env, on your terminal, run the commands below:
+
+`pip install opencv-python`
+
+## Linux
+
+## Windows
+
+# Confirming OpenCV is installed
 
 ## Mac
+Run the commands below when inside the env
+
+`pip freeze | grep open`
+> opencv-python==4.5.1.48 should be in the output.
 
 ## Linux
 
