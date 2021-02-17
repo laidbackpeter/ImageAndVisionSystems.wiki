@@ -24,9 +24,10 @@ This wiki deal with python3 only as the python 2 is officially no longer support
 2.  Choose and select “x86–64 executable installer” for Windows 10–64 bit computer
 3.  Select location to save the executable file.
 4.  Install Python 3.9.1 (64-bit) to your computer.
-5.  Set “Python39” path and “Python39/Scripts” path to environment variable
+5.  Set “Python39” path and “Python39/Scripts” path to environment variable or you can choose add to path on the installation wizard
 6.  Open command prompt and check the python version using
- `python -V`
+ `python --version`
+
 
 
 
