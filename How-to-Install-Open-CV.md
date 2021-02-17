@@ -26,7 +26,8 @@ This wiki deal with python3 only as the python 2 is officially no longer support
 3.Select location to save the executable file.
 4.Install Python 3.9.1 (64-bit) to your computer.
 5.Set “Python39” path and “Python39/Scripts” path to environment variable
-6.Open command prompt and check the python version using “python --version”
+6.Open command prompt and check the python version using
+ `python -V`
 
 
 
@@ -71,10 +72,14 @@ pipenv install --python 3.9.1
 ## Linux
 
 ## Windows
-1. Install using pip  “pip install virtualenv”
-2. Upgrade pip using “python -m pip install -upgrade pip”
-3. Create a virtual environment called venv (“virtualenv venv”)
-4. Move to Scripts folder and activate venv virtual environment using “activate.bat”
+1. Install using pip 
+ `pip install virtualenv`
+2. Upgrade pip using 
+`python -m pip install -upgrade pip`
+3. Create a virtual environment called venv 
+`virtualenv venv`
+4. Move to Scripts folder and activate venv virtual environment using 
+`activate.bat`
 
 # How to install OpenCV
 
