@@ -20,6 +20,15 @@ This wiki deal with python3 only as the python 2 is officially no longer support
 
 ## Windows
 
+1.Download the latest python from  - https://www.python.org/downloads/release/python-391/
+    the latest version is 3.9.1
+2.Choose and select “x86–64 executable installer” for Windows 10–64 bit computer
+3.Select location to save the executable file.
+4.Install Python 3.9.1 (64-bit) to your computer.
+5.Set “Python39” path and “Python39/Scripts” path to environment variable
+6.Open command prompt and check the python version using “python --version”
+
+
 
 # How to install a virtual environment
 A virtual environment is a tool that helps to keep dependencies required by different projects separate by creating isolated python virtual environments for them. 
@@ -62,6 +71,10 @@ pipenv install --python 3.9.1
 ## Linux
 
 ## Windows
+1. Install using pip  “pip install virtualenv”
+2. Upgrade pip using “python -m pip install -upgrade pip”
+3. Create a virtual environment called venv (“virtualenv venv”)
+4. Move to Scripts folder and activate venv virtual environment using “activate.bat”
 
 # How to install OpenCV
 
@@ -73,6 +86,7 @@ While inside the virtual env, on your terminal, run the commands below:
 ## Linux
 
 ## Windows
+`pip install opencv-python`
 
 # Confirming OpenCV is installed
 
