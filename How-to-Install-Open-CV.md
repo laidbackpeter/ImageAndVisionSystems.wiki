@@ -17,6 +17,14 @@ This wiki deal with python3 only as the python 2 is officially no longer support
 > The expected output is `Python 3.9.1`. If you already had python installed the output will be the version of python installed.
 
 ## Linux
+1. First open the terminal and run the below code to get all updates:
+`sudo apt-get update`
+
+2. Next install the latest version of Python (3.9.1 as of now):
+`sudo apt-get install python3.9.1`
+
+3. Confirm Python is installed by checking its version:
+`python3 --version`
 
 ## Windows
 
@@ -70,6 +78,14 @@ pipenv install --python 3.9.1
 
 
 ## Linux
+1. First install pip:
+`apt install python3-pip`
+2. Confirm pip is installed by checking its version:
+`pip3 --version`
+3.Install pipenv (user installation to prevent breaking any system-wide packages):
+`pip3 install --user pipenv`
+4. Install your packages
+`pipenv install <enter-package-name-here>`
 
 ## Windows
 1. Install using pip 
@@ -89,6 +105,9 @@ While inside the virtual env, on your terminal, run the commands below:
 `pip install opencv-python`
 
 ## Linux
+1. Install OpenCV
+`sudo apt install python3-opencv`
+
 
 ## Windows
 `pip install opencv-python`
@@ -102,5 +121,6 @@ Run the commands below when inside the env
 > opencv-python==4.5.1.48 should be in the output.
 
 ## Linux
+`python3 -c “import cv2; print(cv2.__version__)”`
 
 ## Windows
