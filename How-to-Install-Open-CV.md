@@ -125,3 +125,9 @@ Run the following code in the terminal: <br>
 `python3 -c “import cv2; print(cv2.__version__)”`
 
 ## Windows
+* Start python on CMD or open python IDLE.
+* Import Open-CV library
+`import cv2 `
+* If the library gets imported then you've successfully installed Open-CV.
+* To check the version you've installed:
+`print cv2.__version__ `
