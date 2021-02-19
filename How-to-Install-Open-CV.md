@@ -31,11 +31,12 @@ This wiki deal with python3 only as the python 2 is officially no longer support
 1.  Download the latest python from  - https://www.python.org/downloads/release/python-391/ 
 2.  Choose and select “x86–64 executable installer” for Windows 10–64 bit computer
 3.  Select location to save the executable file.
-4.  Install Python 3.9.1 (64-bit) to your computer.
+4.  Install Python 3.9.1 (64-bit) to your computer. When you run the executable file,you will see the screen below
+![Installation Screen](https://github.com/laidbackpeter/ImageAndVisionSystems/blob/main/p1.PNG)
 5.  Set “Python39” path and “Python39/Scripts” path to environment variable or you can choose add to path on the installation wizard
 6.  Open command prompt and check the python version using
  `python --version`
-
+![Check Version](https://github.com/laidbackpeter/ImageAndVisionSystems/blob/main/p--version.PNG)
 
 
 
@@ -131,3 +132,4 @@ Run the following code in the terminal: <br>
 * If the library gets imported then you've successfully installed Open-CV.
 * To check the version you've installed:
 `print (cv2.__version__ )`
+![Check OpenCv version](https://github.com/laidbackpeter/ImageAndVisionSystems/blob/main/check_if_opnecv_installed.PNG)
