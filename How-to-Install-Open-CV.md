@@ -130,4 +130,4 @@ Run the following code in the terminal: <br>
 `import cv2 `
 * If the library gets imported then you've successfully installed Open-CV.
 * To check the version you've installed:
-`print cv2.__version__ `
+`print (cv2.__version__ )`
